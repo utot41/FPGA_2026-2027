@@ -1,0 +1,253 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (win64) Build 6511674 Tue Jun 16 11:02:23 MDT 2026
+| Date         : Mon Dec  7 10:12:05 2026
+| Host         : D322 running 64-bit major release  (build 9200)
+| Design       : fir16_wrapper_ila_top
+| Device       : xc7z020clg400-3
+| Speed File   : -3
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Debug Core Information
+
+Table of Contents
+-----------------
+1. Debug Cores
+1.1 dbg_hub: (labtools_xsdbm_v3, implemented, inserted)
+1.2 u_ila_0: (labtools_ila_v6, implemented, instantiated)
+
+1. Debug Cores
+--------------
+
+1.1 dbg_hub: (labtools_xsdbm_v3, implemented, inserted)
+-------------------------------------------------------
+
+Parameter Data for Debug Core "dbg_hub"
++----------------------+-----------+
+| Parameter            | Value     |
++----------------------+-----------+
+| C_CLK_INPUT_FREQ_HZ  | 300000000 |
++----------------------+-----------+
+| C_ENABLE_CLK_DIVIDER | false     |
++----------------------+-----------+
+| C_USER_SCAN_CHAIN    | 1         |
++----------------------+-----------+
+
+
+Channel Data for Debug Core "dbg_hub"
++---------------+---------+---------------+------------------+----------+------------+------------------+
+| Port Name     | Port    | Port Spec     | Channel Name     | Net Type | MARK_DEBUG | Net Name         |
+|               | Type    |               |                  |          |            |                  |
++---------------+---------+---------------+------------------+----------+------------+------------------+
+| clk           | input   | clk           | clk[0]           | signal   | false      | clk_IBUF_BUFG    |
++---------------+---------+---------------+------------------+----------+------------+------------------+
+
+
+Peripherals Connected to Debug Hub 'dbg_hub' (1 Peripherals):
++-------+----------+---------------+
+| Index | Type     | Instance Name |
++-------+----------+---------------+
+| 0     | ila_v6_2 | u_ila_0       |
++-------+----------+---------------+
+
+
+1.2 u_ila_0: (labtools_ila_v6, implemented, instantiated)
+---------------------------------------------------------
+
+UUID of Debug Core "u_ila_0"
++----------------------------------+
+| UUID                             |
++----------------------------------+
+| 23E7D65A79BC59F7BC47406C1714DFAE |
++----------------------------------+
+
+
+Parameter Data for Debug Core "u_ila_0"
++-----------------------+-------+
+| Parameter             | Value |
++-----------------------+-------+
+| ALL_PROBE_SAME_MU     | true  |
++-----------------------+-------+
+| ALL_PROBE_SAME_MU_CNT | 1     |
++-----------------------+-------+
+| C_ADV_TRIGGER         | false |
++-----------------------+-------+
+| C_DATA_DEPTH          | 1024  |
++-----------------------+-------+
+| C_EN_STRG_QUAL        | false |
++-----------------------+-------+
+| C_INPUT_PIPE_STAGES   | 0     |
++-----------------------+-------+
+| C_TRIGIN_EN           | false |
++-----------------------+-------+
+| C_TRIGOUT_EN          | false |
++-----------------------+-------+
+
+
+Channel Data for Debug Core "u_ila_0"
++---------------+---------+---------------+--------------------------------+------------------+----------+------------+-------------------------+
+| Port Name     | Port    | Port Spec     | Parameters                     | Channel Name     | Net Type | MARK_DEBUG | Net Name                |
+|               | Type    |               |                                |                  |          |            |                         |
++---------------+---------+---------------+--------------------------------+------------------+----------+------------+-------------------------+
+| clk           | input   | clk           |                                | clk[0]           | signal   | false      | clk_IBUF_BUFG           |
++---------------+---------+---------------+--------------------------------+------------------+----------+------------+-------------------------+
+| probe0        | input   | probe         | PROBE_TYPE=DATA_AND_TRIGGER    | probe0[0]        | signal   | true       | ila_temp_tcu_bus[0]     |
+|               |         |               |                                | probe0[1]        | signal   | true       | ila_temp_tcu_bus[1]     |
+|               |         |               |                                | probe0[2]        | signal   | true       | ila_temp_tcu_bus[2]     |
+|               |         |               |                                | probe0[3]        | signal   | true       | ila_temp_tcu_bus[3]     |
+|               |         |               |                                | probe0[4]        | signal   | true       | ila_temp_tcu_bus[4]     |
+|               |         |               |                                | probe0[5]        | signal   | true       | ila_temp_tcu_bus[5]     |
+|               |         |               |                                | probe0[6]        | signal   | true       | ila_temp_tcu_bus[6]     |
+|               |         |               |                                | probe0[7]        | signal   | true       | ila_temp_tcu_bus[7]     |
+|               |         |               |                                | probe0[8]        | signal   | true       | ila_temp_tcu_bus[8]     |
+|               |         |               |                                | probe0[9]        | signal   | true       | ila_temp_tcu_bus[9]     |
+|               |         |               |                                | probe0[10]       | signal   | true       | ila_temp_tcu_bus[10]    |
+|               |         |               |                                | probe0[11]       | signal   | true       | ila_temp_tcu_bus[11]    |
+|               |         |               |                                | probe0[12]       | signal   | true       | ila_temp_tcu_bus[12]    |
+|               |         |               |                                | probe0[13]       | signal   | true       | ila_temp_tcu_bus[13]    |
+|               |         |               |                                | probe0[14]       | signal   | true       | ila_temp_tcu_bus[14]    |
+|               |         |               |                                | probe0[15]       | signal   | true       | ila_temp_tcu_bus[15]    |
+|               |         |               |                                | probe0[16]       | signal   | true       | ila_temp_tcu_bus[16]    |
+|               |         |               |                                | probe0[17]       | signal   | true       | ila_temp_tcu_bus[17]    |
+|               |         |               |                                | probe0[18]       | signal   | true       | ila_temp_tcu_bus[18]    |
+|               |         |               |                                | probe0[19]       | signal   | true       | ila_temp_tcu_bus[19]    |
+|               |         |               |                                | probe0[20]       | signal   | true       | ila_temp_tcu_bus[20]    |
+|               |         |               |                                | probe0[21]       | signal   | true       | ila_temp_tcu_bus[21]    |
+|               |         |               |                                | probe0[22]       | signal   | true       | ila_temp_tcu_bus[22]    |
+|               |         |               |                                | probe0[23]       | signal   | true       | ila_temp_tcu_bus[23]    |
+|               |         |               |                                | probe0[24]       | signal   | true       | ila_temp_tcu_bus[24]    |
+|               |         |               |                                | probe0[25]       | signal   | true       | ila_temp_tcu_bus[25]    |
+|               |         |               |                                | probe0[26]       | signal   | true       | ila_temp_tcu_bus[26]    |
+|               |         |               |                                | probe0[27]       | signal   | true       | ila_temp_tcu_bus[27]    |
+|               |         |               |                                | probe0[28]       | signal   | true       | ila_temp_tcu_bus[28]    |
+|               |         |               |                                | probe0[29]       | signal   | true       | ila_temp_tcu_bus[29]    |
+|               |         |               |                                | probe0[30]       | signal   | true       | ila_temp_tcu_bus[30]    |
+|               |         |               |                                | probe0[31]       | signal   | true       | ila_temp_tcu_bus[31]    |
+|               |         |               |                                | probe0[32]       | signal   | true       | ila_temp_tcu_bus[32]    |
+|               |         |               |                                | probe0[33]       | signal   | true       | ila_temp_tcu_bus[33]    |
+|               |         |               |                                | probe0[34]       | signal   | true       | ila_temp_tcu_bus[34]    |
+|               |         |               |                                | probe0[35]       | signal   | true       | ila_temp_tcu_bus[35]    |
+|               |         |               |                                | probe0[36]       | signal   | true       | ila_temp_tcu_bus[36]    |
+|               |         |               |                                | probe0[37]       | signal   | true       | ila_temp_tcu_bus[37]    |
+|               |         |               |                                | probe0[38]       | signal   | true       | ila_temp_tcu_bus[38]    |
+|               |         |               |                                | probe0[39]       | signal   | true       | ila_temp_tcu_bus[39]    |
+|               |         |               |                                | probe0[40]       | signal   | true       | ila_temp_tcu_bus[40]    |
+|               |         |               |                                | probe0[41]       | signal   | true       | ila_temp_tcu_bus[41]    |
+|               |         |               |                                | probe0[42]       | signal   | true       | ila_temp_tcu_bus[42]    |
+|               |         |               |                                | probe0[43]       | signal   | true       | ila_temp_tcu_bus[43]    |
+|               |         |               |                                | probe0[44]       | signal   | true       | ila_temp_tcu_bus[44]    |
+|               |         |               |                                | probe0[45]       | signal   | true       | ila_temp_tcu_bus[45]    |
+|               |         |               |                                | probe0[46]       | signal   | true       | ila_temp_tcu_bus[46]    |
+|               |         |               |                                | probe0[47]       | signal   | true       | ila_temp_tcu_bus[47]    |
+|               |         |               |                                | probe0[48]       | signal   | true       | ila_temp_tcu_bus[48]    |
+|               |         |               |                                | probe0[49]       | signal   | true       | ila_temp_tcu_bus[49]    |
+|               |         |               |                                | probe0[50]       | signal   | true       | ila_temp_tcu_bus[50]    |
+|               |         |               |                                | probe0[51]       | signal   | true       | ila_temp_tcu_bus[51]    |
+|               |         |               |                                | probe0[52]       | signal   | true       | ila_temp_tcu_bus[52]    |
+|               |         |               |                                | probe0[53]       | signal   | true       | ila_temp_tcu_bus[53]    |
+|               |         |               |                                | probe0[54]       | signal   | true       | ila_temp_tcu_bus[54]    |
+|               |         |               |                                | probe0[55]       | signal   | true       | ila_temp_tcu_bus[55]    |
+|               |         |               |                                | probe0[56]       | signal   | true       | ila_temp_tcu_bus[56]    |
+|               |         |               |                                | probe0[57]       | signal   | true       | ila_temp_tcu_bus[57]    |
+|               |         |               |                                | probe0[58]       | signal   | true       | ila_temp_tcu_bus[58]    |
+|               |         |               |                                | probe0[59]       | signal   | true       | ila_temp_tcu_bus[59]    |
+|               |         |               |                                | probe0[60]       | signal   | true       | ila_temp_tcu_bus[60]    |
+|               |         |               |                                | probe0[61]       | signal   | true       | ila_temp_tcu_bus[61]    |
+|               |         |               |                                | probe0[62]       | signal   | true       | ila_temp_tcu_bus[62]    |
+|               |         |               |                                | probe0[63]       | signal   | true       | ila_temp_tcu_bus[63]    |
++---------------+---------+---------------+--------------------------------+------------------+----------+------------+-------------------------+
+| probe1        | input   | probe         | PROBE_TYPE=DATA_AND_TRIGGER    | probe1[0]        | signal   | true       | ila_rpm_stress[0]       |
+|               |         |               |                                | probe1[1]        | signal   | true       | ila_rpm_stress[1]       |
+|               |         |               |                                | probe1[2]        | signal   | true       | ila_rpm_stress[2]       |
+|               |         |               |                                | probe1[3]        | signal   | true       | ila_rpm_stress[3]       |
+|               |         |               |                                | probe1[4]        | signal   | true       | ila_rpm_stress[4]       |
+|               |         |               |                                | probe1[5]        | signal   | true       | ila_rpm_stress[5]       |
+|               |         |               |                                | probe1[6]        | signal   | true       | ila_rpm_stress[6]       |
+|               |         |               |                                | probe1[7]        | signal   | true       | ila_rpm_stress[7]       |
+|               |         |               |                                | probe1[8]        | signal   | true       | ila_rpm_stress[8]       |
+|               |         |               |                                | probe1[9]        | signal   | true       | ila_rpm_stress[9]       |
+|               |         |               |                                | probe1[10]       | signal   | true       | ila_rpm_stress[10]      |
+|               |         |               |                                | probe1[11]       | signal   | true       | ila_rpm_stress[11]      |
+|               |         |               |                                | probe1[12]       | signal   | true       | ila_rpm_stress[12]      |
+|               |         |               |                                | probe1[13]       | signal   | true       | ila_rpm_stress[13]      |
+|               |         |               |                                | probe1[14]       | signal   | true       | ila_rpm_stress[14]      |
+|               |         |               |                                | probe1[15]       | signal   | true       | ila_rpm_stress[15]      |
+|               |         |               |                                | probe1[16]       | signal   | true       | ila_rpm_stress[16]      |
+|               |         |               |                                | probe1[17]       | signal   | true       | ila_rpm_stress[17]      |
+|               |         |               |                                | probe1[18]       | signal   | true       | ila_rpm_stress[18]      |
+|               |         |               |                                | probe1[19]       | signal   | true       | ila_rpm_stress[19]      |
+|               |         |               |                                | probe1[20]       | signal   | true       | ila_rpm_stress[20]      |
+|               |         |               |                                | probe1[21]       | signal   | true       | ila_rpm_stress[21]      |
+|               |         |               |                                | probe1[22]       | signal   | true       | ila_rpm_stress[22]      |
+|               |         |               |                                | probe1[23]       | signal   | true       | ila_rpm_stress[23]      |
+|               |         |               |                                | probe1[24]       | signal   | true       | ila_rpm_stress[24]      |
+|               |         |               |                                | probe1[25]       | signal   | true       | ila_rpm_stress[25]      |
+|               |         |               |                                | probe1[26]       | signal   | true       | ila_rpm_stress[26]      |
+|               |         |               |                                | probe1[27]       | signal   | true       | ila_rpm_stress[27]      |
+|               |         |               |                                | probe1[28]       | signal   | true       | ila_rpm_stress[28]      |
+|               |         |               |                                | probe1[29]       | signal   | true       | ila_rpm_stress[29]      |
+|               |         |               |                                | probe1[30]       | signal   | true       | ila_rpm_stress[30]      |
+|               |         |               |                                | probe1[31]       | signal   | true       | ila_rpm_stress[31]      |
++---------------+---------+---------------+--------------------------------+------------------+----------+------------+-------------------------+
+| probe2        | input   | probe         | PROBE_TYPE=DATA_AND_TRIGGER    | probe2[0]        | signal   | true       | ila_stft_bands[0]       |
+|               |         |               |                                | probe2[1]        | signal   | true       | ila_stft_bands[1]       |
+|               |         |               |                                | probe2[2]        | signal   | true       | ila_stft_bands[2]       |
+|               |         |               |                                | probe2[3]        | signal   | true       | ila_stft_bands[3]       |
+|               |         |               |                                | probe2[4]        | signal   | true       | ila_stft_bands[4]       |
+|               |         |               |                                | probe2[5]        | signal   | true       | ila_stft_bands[5]       |
+|               |         |               |                                | probe2[6]        | signal   | true       | ila_stft_bands[6]       |
+|               |         |               |                                | probe2[7]        | signal   | true       | ila_stft_bands[7]       |
+|               |         |               |                                | probe2[8]        | signal   | true       | ila_stft_bands[8]       |
+|               |         |               |                                | probe2[9]        | signal   | true       | ila_stft_bands[9]       |
+|               |         |               |                                | probe2[10]       | signal   | true       | ila_stft_bands[10]      |
+|               |         |               |                                | probe2[11]       | signal   | true       | ila_stft_bands[11]      |
+|               |         |               |                                | probe2[12]       | signal   | true       | ila_stft_bands[12]      |
+|               |         |               |                                | probe2[13]       | signal   | true       | ila_stft_bands[13]      |
+|               |         |               |                                | probe2[14]       | signal   | true       | ila_stft_bands[14]      |
+|               |         |               |                                | probe2[15]       | signal   | true       | ila_stft_bands[15]      |
+|               |         |               |                                | probe2[16]       | signal   | true       | ila_stft_bands[16]      |
+|               |         |               |                                | probe2[17]       | signal   | true       | ila_stft_bands[17]      |
+|               |         |               |                                | probe2[18]       | signal   | true       | ila_stft_bands[18]      |
+|               |         |               |                                | probe2[19]       | signal   | true       | ila_stft_bands[19]      |
+|               |         |               |                                | probe2[20]       | signal   | true       | ila_stft_bands[20]      |
+|               |         |               |                                | probe2[21]       | signal   | true       | ila_stft_bands[21]      |
+|               |         |               |                                | probe2[22]       | signal   | true       | ila_stft_bands[22]      |
+|               |         |               |                                | probe2[23]       | signal   | true       | ila_stft_bands[23]      |
+|               |         |               |                                | probe2[24]       | signal   | true       | ila_stft_bands[24]      |
+|               |         |               |                                | probe2[25]       | signal   | true       | ila_stft_bands[25]      |
+|               |         |               |                                | probe2[26]       | signal   | true       | ila_stft_bands[26]      |
+|               |         |               |                                | probe2[27]       | signal   | true       | ila_stft_bands[27]      |
+|               |         |               |                                | probe2[28]       | signal   | true       | ila_stft_bands[28]      |
+|               |         |               |                                | probe2[29]       | signal   | true       | ila_stft_bands[29]      |
+|               |         |               |                                | probe2[30]       | signal   | true       | ila_stft_bands[30]      |
+|               |         |               |                                | probe2[31]       | signal   | true       | ila_stft_bands[31]      |
+|               |         |               |                                | probe2[32]       | signal   | true       | ila_stft_bands[32]      |
+|               |         |               |                                | probe2[33]       | signal   | true       | ila_stft_bands[33]      |
+|               |         |               |                                | probe2[34]       | signal   | true       | ila_stft_bands[34]      |
+|               |         |               |                                | probe2[35]       | signal   | true       | ila_stft_bands[35]      |
+|               |         |               |                                | probe2[36]       | signal   | true       | ila_stft_bands[36]      |
+|               |         |               |                                | probe2[37]       | signal   | true       | ila_stft_bands[37]      |
+|               |         |               |                                | probe2[38]       | signal   | true       | ila_stft_bands[38]      |
+|               |         |               |                                | probe2[39]       | signal   | true       | ila_stft_bands[39]      |
+|               |         |               |                                | probe2[40]       | signal   | true       | ila_stft_bands[40]      |
+|               |         |               |                                | probe2[41]       | signal   | true       | ila_stft_bands[41]      |
+|               |         |               |                                | probe2[42]       | signal   | true       | ila_stft_bands[42]      |
+|               |         |               |                                | probe2[43]       | signal   | true       | ila_stft_bands[43]      |
+|               |         |               |                                | probe2[44]       | signal   | true       | ila_stft_bands[44]      |
+|               |         |               |                                | probe2[45]       | signal   | true       | ila_stft_bands[45]      |
+|               |         |               |                                | probe2[46]       | signal   | true       | ila_stft_bands[46]      |
+|               |         |               |                                | probe2[47]       | signal   | true       | ila_stft_bands[47]      |
++---------------+---------+---------------+--------------------------------+------------------+----------+------------+-------------------------+
+| probe3        | input   | probe         | PROBE_TYPE=DATA_AND_TRIGGER    | probe3[0]        | signal   | true       | reg_recipe_id[0]        |
+|               |         |               |                                | probe3[1]        | signal   | true       | reg_recipe_id[1]        |
+|               |         |               |                                | probe3[2]        | signal   | true       | reg_recipe_id[2]        |
++---------------+---------+---------------+--------------------------------+------------------+----------+------------+-------------------------+
+| probe4        | input   | probe         | PROBE_TYPE=DATA_AND_TRIGGER    | probe4[0]        | signal   | true       | ila_status_flags[0]     |
+|               |         |               |                                | probe4[1]        | signal   | true       | ila_status_flags[1]     |
+|               |         |               |                                | probe4[2]        | signal   | true       | ila_status_flags[2]     |
+|               |         |               |                                | probe4[3]        | signal   | true       | ila_status_flags[3]     |
+|               |         |               |                                | probe4[4]        | signal   | true       | ila_status_flags[4]     |
+|               |         |               |                                | probe4[5]        | signal   | true       | ila_status_flags[5]     |
++---------------+---------+---------------+--------------------------------+------------------+----------+------------+-------------------------+
+
+

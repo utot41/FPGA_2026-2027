@@ -46,7 +46,7 @@ module fir16_axi_lite_wrapper (
     reg signed [15:0] reg_rotor_tcu_in;  // Addr 0x2
     reg signed [15:0] reg_body_tcu_in;   // Addr 0x3
     reg signed [15:0] reg_door_tcu_in;   // Addr 0x4
-    reg        [1:0]  reg_recipe_id;     // Addr 0x5
+    reg        [2:0]  reg_recipe_id;     // Addr 0x5 (1:A100..5:A140)
 
     // Çekirdek (fir16_top) Çıkış Sinyalleri
     wire signed [35:0] w_y_out;
@@ -56,6 +56,8 @@ module fir16_axi_lite_wrapper (
     wire signed [15:0] w_pred_temp_x100;
     wire               w_pred_maint_flag;
     wire        [1:0]  w_pred_maint_code;
+    wire               w_rpm_low_flag;
+    wire               w_temp_low_flag;
     wire        [15:0] w_maint_stress_cnt;
     wire signed [15:0] w_spec_band0_dc;
     wire signed [15:0] w_spec_band1_low;
@@ -91,6 +93,8 @@ module fir16_axi_lite_wrapper (
         .pred_temp_x100        (w_pred_temp_x100),
         .pred_maint_flag       (w_pred_maint_flag),
         .pred_maint_code       (w_pred_maint_code),
+        .rpm_low_flag          (w_rpm_low_flag),
+        .temp_low_flag         (w_temp_low_flag),
         .maint_stress_cnt      (w_maint_stress_cnt),
         .spec_band0_dc         (w_spec_band0_dc),
         .spec_band1_low        (w_spec_band1_low),
@@ -109,7 +113,7 @@ module fir16_axi_lite_wrapper (
             reg_rotor_tcu_in <= 16'sd0;
             reg_body_tcu_in  <= 16'sd0;
             reg_door_tcu_in  <= 16'sd0;
-            reg_recipe_id    <= 2'd2;
+            reg_recipe_id    <= 3'd2;
         end else if (bus_wr_en) begin
             case (bus_addr)
                 4'h0: reg_sample_in[bus_nibble_sel*4 +: 4]    <= bus_wdata;
@@ -117,7 +121,7 @@ module fir16_axi_lite_wrapper (
                 4'h2: reg_rotor_tcu_in[bus_nibble_sel*4 +: 4] <= bus_wdata;
                 4'h3: reg_body_tcu_in[bus_nibble_sel*4 +: 4]  <= bus_wdata;
                 4'h4: reg_door_tcu_in[bus_nibble_sel*4 +: 4]  <= bus_wdata;
-                4'h5: reg_recipe_id                           <= bus_wdata[1:0];
+                4'h5: reg_recipe_id                           <= bus_wdata[2:0];
                 default: ;
             endcase
         end
@@ -140,7 +144,7 @@ module fir16_axi_lite_wrapper (
             4'hA: selected_word = w_active_high_thresh;
             4'hB: selected_word = w_y_out[15:0];
             4'hC: selected_word = w_y_out[31:16];
-            4'hD: selected_word = {8'd0, w_y_out[35:32], w_spectral_anomaly_flag, w_pred_maint_flag, w_pred_maint_code};
+            4'hD: selected_word = {6'd0, w_y_out[35:32], w_temp_low_flag, w_rpm_low_flag, w_spectral_anomaly_flag, w_pred_maint_flag, w_pred_maint_code};
             4'hE: selected_word = reg_sample_in;
             4'hF: selected_word = reg_rpm_in;
             default: selected_word = 16'd0;

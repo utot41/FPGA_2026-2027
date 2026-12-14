@@ -1,15 +1,17 @@
 # Ignore everything in the root directory by default
 /*
 
-# Keep repository metadata and existing tracked files
+# Keep repository metadata and tracked documents
 !.gitignore
 !README.md
-!Ilerleme_Sunumu_30.11.2026_V1.4.pptx
+!01_SGO_Banbury_FPGA_v1.6.docx
+!02_KTP_Banbury_FPGA_v1.6.docx
+!Ilerleme_Sunumu_14.12.2026_V1.6.pptx
 
 # Keep the Vivado project folder
 !Zynq_temp_v1.1/
 
-# Ignore Vivado generated, cache, and simulation artifacts inside Zynq_temp_v1.1
+# Ignore Vivado generated, cache, IP build, checkpoint, and simulation artifacts inside Zynq_temp_v1.1
 Zynq_temp_v1.1/*.cache/
 Zynq_temp_v1.1/*.hw/
 Zynq_temp_v1.1/*.ip_user_files/
@@ -20,3 +22,5 @@ Zynq_temp_v1.1/.Xil/
 Zynq_temp_v1.1/*.jou
 Zynq_temp_v1.1/*.log
 Zynq_temp_v1.1/*.str
+Zynq_temp_v1.1/bitstream/ip_ila/
+Zynq_temp_v1.1/**/*.dcp
